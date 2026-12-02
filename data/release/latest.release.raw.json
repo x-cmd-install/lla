@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 30007296,
       "digest": "sha256:ce23511a05a524ca58eb5ee7a35cb47435b8564bae8518f10ff8093ae18fa5d6",
-      "download_count": 18,
+      "download_count": 22,
       "created_at": "2026-11-20T17:00:26Z",
       "updated_at": "2026-11-20T17:00:28Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-windows-amd64.exe"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 34503886,
       "digest": "sha256:32fb7caeb693b11b1beb3142fb3ccda6cb857705a37df8568287d4dd6871b3ab",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-20T17:00:41Z",
       "updated_at": "2026-11-20T17:00:44Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/plugins-linux-amd64.zip"
