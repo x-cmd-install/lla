@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9920915,
       "digest": "sha256:0e7af83a108a010b0bccfef7da16d6e471bf94b7eb047f1cd5b1a3b414f079e6",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-20T16:59:54Z",
       "updated_at": "2026-11-20T16:59:55Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-0.9.2-1.aarch64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5548581,
       "digest": "sha256:bc43643371c344f1e35c39d64591b5210c89b010ca84e80d3044d3d4a8ad32a9",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-20T16:59:56Z",
       "updated_at": "2026-11-20T16:59:57Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-0.9.2-1.i686.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10010605,
       "digest": "sha256:69be698e8b924507f85e46302ebea7d3483b7e03481e794a61b9ea8622255c6e",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-11-20T17:00:00Z",
       "updated_at": "2026-11-20T17:00:00Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-0.9.2-r0.aarch64.apk"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 26302056,
       "digest": "sha256:3c373e90b5c75d2bc7c068b9273bd5efce84f6b59208ce4ab425ff197ce09bf4",
-      "download_count": 27,
+      "download_count": 34,
       "created_at": "2026-11-20T17:00:06Z",
       "updated_at": "2026-11-20T17:00:07Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-linux-amd64"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 34503886,
       "digest": "sha256:32fb7caeb693b11b1beb3142fb3ccda6cb857705a37df8568287d4dd6871b3ab",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-20T17:00:41Z",
       "updated_at": "2026-11-20T17:00:44Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/plugins-linux-amd64.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 35600855,
       "digest": "sha256:eb6744c19bf367ce1ac7ad3466ef648296fab1702991c9c2fbb1bb40c2d661a7",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-20T17:00:56Z",
       "updated_at": "2026-11-20T17:00:58Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/plugins-macos-amd64.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 3097,
       "digest": "sha256:cd2a911171cfdccd8addce95b5d5724c1e30ede7f1c41d8d3fb422ae37793ae2",
-      "download_count": 32,
+      "download_count": 35,
       "created_at": "2026-11-20T16:59:47Z",
       "updated_at": "2026-11-20T16:59:47Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/SHA256SUMS"
