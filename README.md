@@ -38,7 +38,7 @@ Total: **68,880** lines of code across **267** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,237 · **Forks**: 26 · **Open issues**: 59 · **Contributors**: 11
+- **Stars**: 1,238 · **Forks**: 26 · **Open issues**: 59 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **68,880** lines of code across **267** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 12 | 0 | 1 | 0 | 21 |
-| last60d | 2026-10-09 | 4 | 12 | 0 | 1 | 1 | 21 |
-| 90d | 2026-09-09 | 6 | 17 | 0 | 1 | 1 | 27 |
-| last180d | 2026-06-11 | 16 | 31 | 0 | 6 | 1 | 79 |
-| 360d | 2025-12-13 | 22 | 43 | 0 | 9 | 1 | 117 |
-| last720d | 2024-12-18 | 33 | 81 | 0 | 41 | 1 | 399 |
+| 30d | 2026-11-09 | 4 | 12 | 0 | 1 | 0 | 21 |
+| last60d | 2026-10-10 | 4 | 12 | 0 | 1 | 1 | 21 |
+| 90d | 2026-09-10 | 6 | 17 | 0 | 1 | 1 | 27 |
+| last180d | 2026-06-12 | 16 | 31 | 0 | 6 | 1 | 79 |
+| 360d | 2025-12-14 | 22 | 43 | 0 | 9 | 1 | 117 |
+| last720d | 2024-12-19 | 33 | 75 | 0 | 40 | 1 | 395 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for lla lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:24:09Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:21:28Z._
