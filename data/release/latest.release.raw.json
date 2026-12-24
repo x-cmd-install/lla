@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 25687592,
       "digest": "sha256:c5dc2e65ccaa2b65427f80145375b1dfab8a5d0f6b169735c155b880bd3a830b",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-18T17:26:05Z",
       "updated_at": "2026-12-18T17:26:07Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla-linux-amd64-musl"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 20948752,
       "digest": "sha256:99fb0282abfe0ec4f157e5568594d46837a3e1c09c2f946bdce139ffc6c8fb19",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-18T17:26:08Z",
       "updated_at": "2026-12-18T17:26:10Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla-linux-arm64"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 20538368,
       "digest": "sha256:d3a8642598eee9d29f20bf5ac0650cfaa7fa2b8fd94db5b0d65eac3a856fcbc7",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-18T17:26:19Z",
       "updated_at": "2026-12-18T17:26:21Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla-macos-arm64"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 34507759,
       "digest": "sha256:074e357c84cbf8a218bfe510873a82f01c0d26fcad7b71ef34cb36dc3f13b85a",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-18T17:26:44Z",
       "updated_at": "2026-12-18T17:26:46Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/plugins-linux-amd64.zip"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 3097,
       "digest": "sha256:72666a80064df001c3209b73803d9b270345fbf7e398e99e4e84bc875ee38b3c",
-      "download_count": 26,
+      "download_count": 29,
       "created_at": "2026-12-18T17:25:39Z",
       "updated_at": "2026-12-18T17:25:39Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/SHA256SUMS"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 33141,
       "digest": "sha256:d1b82a183fa54552fa26a6eafb0ee0213da5e6857bd1e9da85a39f7d4b5d2c78",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-18T17:27:28Z",
       "updated_at": "2026-12-18T17:27:28Z",
       "browser_download_url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/themes.zip"
