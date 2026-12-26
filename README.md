@@ -48,12 +48,12 @@ Total: **69,039** lines of code across **267** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 2 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-26 | 5 | 14 | 0 | 2 | 1 | 24 |
-| 90d | 2026-09-26 | 6 | 17 | 0 | 2 | 1 | 28 |
-| last180d | 2026-06-28 | 17 | 33 | 0 | 7 | 1 | 82 |
-| 360d | 2025-12-30 | 21 | 42 | 0 | 10 | 1 | 107 |
-| last720d | 2025-01-04 | 31 | 69 | 0 | 35 | 1 | 307 |
+| 30d | 2026-11-26 | 1 | 2 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-27 | 5 | 14 | 0 | 2 | 1 | 24 |
+| 90d | 2026-09-27 | 6 | 17 | 0 | 2 | 1 | 28 |
+| last180d | 2026-06-29 | 17 | 33 | 0 | 6 | 1 | 82 |
+| 360d | 2025-12-31 | 21 | 42 | 0 | 10 | 1 | 107 |
+| last720d | 2025-01-05 | 30 | 69 | 0 | 34 | 1 | 284 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for lla lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:52:21Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:48:43Z._
